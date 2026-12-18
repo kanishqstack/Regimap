@@ -49,7 +49,7 @@ Saudi Arabia and Australia**.
 ## Honest status
 
 **The model fails its own backtest.** Run against a real company's real expansion using only
-information available at a 2021 cut-off, it got **4 of 7 predictions broadly right — 57%**,
+information available at a 2021 cut-off, it got **4 of 7 predictions broadly right ~ 57%**,
 against a 70% pass mark set in advance.
 
 Three findings from that test matter more than the score:
