@@ -1,11 +1,11 @@
 # RegiMap
 
-**A market-access screening model for generic drug portfolios — and an honest account of how it
+**A market-access screening model for generic drug portfolios and an honest account of how it
 performed when tested.**
 
 > **We are asking for criticism, not applause.** This model has been backtested once and it
 > failed. It is published in that state deliberately. If you are an analyst, a student, or anyone
-> who has to assess a business without being a pharmaceutical regulatory specialist, the questions
+> who has to assess a business with or without being a pharmaceutical regulatory specialist, the questions
 > at the bottom of this page are the ones we want answered.
 
 ---
@@ -16,7 +16,7 @@ A generic drug company sells the same medicine in a number of countries. It coul
 in more. **Which other countries, and how much work would each one take?**
 
 That question matters most when somebody is buying the company. A private equity buyer wants to
-know whether the growth story — "we'll expand into new markets" — is real or decorative. Expanding
+know whether the growth story 'we'll expand into new markets' is real or decorative. Expanding
 into a new country can mean anything from filing paperwork you already have, to running a fresh
 clinical study costing six figures and eighteen months. The difference between those two is the
 difference between a good deal and a bad one.
@@ -31,8 +31,8 @@ For each **product × country** pair, it estimates how much work entry would tak
 
 | | Meaning |
 |---|---|
-| **A** | No extra product work — existing evidence is accepted as it stands |
-| **B** | Bridging — you have a study, it needs re-presenting for this regulator |
+| **A** | No extra product work, existing evidence is accepted as it stands |
+| **B** | Bridging: you have a study, it needs re-presenting for this regulator |
 | **C** | Packaging and artwork changes |
 | **D** | A factory inspection is likely |
 | **E** | New clinical or quality data needed — a fresh bioequivalence study |
@@ -56,7 +56,7 @@ Three findings from that test matter more than the score:
 
 1. **The model predicts *work*; the only public evidence is *approval dates*.** The gap between
    the two is the company's own filing queue, which no regulator publishes. One product was
-   predicted hardest and arrived fastest — 11 months. This may mean the test was the wrong test,
+   predicted hardest and arrived fastest i.e. 11 months. This may mean the test was the wrong test,
    rather than the model being wrong, and we have not resolved which.
 
 2. **Nine of its eleven country fields change nothing.** Of eleven researched and sourced fields
@@ -64,14 +64,14 @@ Three findings from that test matter more than the score:
    inspection flag. The rest are inert. We found this by flipping each input and counting how many
    of 102 results changed.
 
-3. **The verdict rests on one contested classification.** Reclassify a single ingredient — a call
-   that the European Medicines Agency's own guidance declines to settle — and the score moves from
+3. **The verdict rests on one contested classification.** Reclassify a single ingredient, a call
+   that the European Medicines Agency's own guidance declines to settle, and the score moves from
    57% to 71%, failing to passing. At a second reclassification it reaches 86%. A pass mark that
    swings on that is not yet a pass mark.
 
 The first backtest attempt failed outright, before scoring: the company chosen turned out to have
 registered most of the test products *before* the cut-off date, leaving nothing to score. That
-protocol is published too, with its change log, in `backtest/`. It is the most instructive document
+protocol is published too, with its change log, in `backtest`. It is the most instructive document
 here.
 
 ## What's in this repository
@@ -102,9 +102,9 @@ Please open an issue, or comment on an existing one. Blunt is fine, and more use
 2. **Does the A–F effort ladder match how you would think about the problem?** If you were sizing
    up this business, is "how much work to enter country X" the question you'd want answered, or
    would you want something else?
-3. **Does the backtest read as evidence, or as excuse-making?** We think a documented failure is
+3. **Does the backtest read as evidence, or as excuse making?** We think a documented failure is
    worth more than an untested model. Tell us if that reads as self-serving.
-4. **Would any of this be usable in a case competition or a first-pass commercial assessment?**
+4. **Would any of this be usable in a case competition or a first- ass commercial assessment?**
    If not, what would have to change?
 5. **What is obviously missing?** One known gap: the model has no dimension for patents or market
    exclusivity, which plausibly explains some of what it got wrong.
@@ -123,8 +123,8 @@ Please open an issue, or comment on an existing one. Blunt is fine, and more use
 
 ## Attribution and licence
 
-Developed at **[FIRM NAME]** under the direction of **Eaishvarya Prakash**, by
-**[YOUR NAME]**. Published with permission.
+Developed at **[Easihman Pharma]** under the direction of **Eaishvarya Prakash**, by
+**[Kanishq Pandey]**. Published with permission.
 
 Licensed **CC BY 4.0** — use it, adapt it, please credit it.
 
