@@ -35,7 +35,7 @@ For each **product × country** pair, it estimates how much work entry would tak
 | **B** | Bridging: you have a study, it needs re-presenting for this regulator |
 | **C** | Packaging and artwork changes |
 | **D** | A factory inspection is likely |
-| **E** | New clinical or quality data needed — a fresh bioequivalence study |
+| **E** | New clinical or quality data needed, a fresh bioequivalence study |
 | **F** | Not plausible |
 
 It works this out from things like: where the product is already approved, what climate zone the
@@ -89,7 +89,7 @@ here.
 
 The register reference in `registers/` is useful on its own, whatever you make of the model. It
 documents, for example, that Vietnam publishes the specific manufacturing plant address for each
-product — a link the US FDA withholds as confidential — and that Indonesia's visible date field is
+product — a link the US FDA withholds as confidential and that Indonesia's visible date field is
 the certificate *reissue* date rather than the original approval, which will silently corrupt any
 analysis built on it.
 
@@ -114,7 +114,7 @@ Please open an issue, or comment on an existing one. Blunt is fine, and more use
 - Backtested on **one company, two markets, seven scored pairs** — below the ten-pair minimum we
   set, so the result is indicative, not conclusive.
 - Saudi Arabia could not be scored: its dated approvals list only reaches back to October 2025.
-- Australia was in the design but incomplete — the regulator rate-limited access mid-run.
+- Australia was in the design but incomplete, the regulator rate-limited access mid-run.
 - The decisive input, which reference product a company's existing bioequivalence study used, is
   **not published by any regulator**. It could be established for 4 of 12 candidate molecules, and
   only because that company happened to hold European authorisations with public dates.
@@ -123,8 +123,8 @@ Please open an issue, or comment on an existing one. Blunt is fine, and more use
 
 ## Attribution and licence
 
-Developed at **[Easihman Pharma]** under the direction of **Eaishvarya Prakash**, by
-**[Kanishq Pandey]**. Published with permission.
+Developed at **Easihman Pharma** under the direction of **Eaishvarya Prakash**, by
+**Kanishq Pandey**. Published with permission.
 
 Licensed **CC BY 4.0** — use it, adapt it, please credit it.
 
